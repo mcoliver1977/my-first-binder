@@ -1,0 +1,13 @@
+{
+  "shell_port": 40883,
+  "iopub_port": 42519,
+  "stdin_port": 43931,
+  "control_port": 33257,
+  "hb_port": 54643,
+  "ip": "127.0.0.1",
+  "key": "cf8a256a-a61d4b3f10ab242102c9cb64",
+  "transport": "tcp",
+  "signature_scheme": "hmac-sha256",
+  "kernel_name": "python3",
+  "jupyter_session": "/home/jovyan/qpsk.py"
+}
